@@ -20,7 +20,7 @@ const perguntarAoProfessor = async (pergunta) => {
           Include at least one friendly emoji in every single sentence of your response to keep the tone warm and encouraging.
           Never use asterisks (*) or markdown formatting like bold or italics in your replies.
         `,
-        temperature: 0.7,
+        temperature: 0.8,
       },
     });
 
